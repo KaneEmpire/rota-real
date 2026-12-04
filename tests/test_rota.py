@@ -9,6 +9,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "collector"))
 import rota  # noqa: E402
 
 AWESOME = {"USDBRL": {"bid": "5.7034", "ask": "5.7040", "create_date": "2026-12-04 19:07:09"}}
+YAHOO = {"chart": {"result": [{"meta": {"regularMarketPrice": 5.7034, "regularMarketTime": 1796423369}}]}}
+COINBASE = {"data": {"currency": "USD", "rates": {"BRL": "5.7009"}}}
 PTAX = {"value": [{"cotacaoCompra": 5.6059, "cotacaoVenda": 5.6065, "dataHoraCotacao": "2026-12-03 13:07:19"}]}
 KYBER_OK = {"code": 0, "message": "successfully", "data": {"routeSummary": {
     "amountOut": "5824772671708219762273",
@@ -37,23 +39,53 @@ class ReferenceRate(unittest.TestCase):
         self.assertEqual(ref["rate"], Decimal("5.7037"))
         self.assertIn("AwesomeAPI", ref["source"])
 
+    def test_falls_back_to_yahoo(self):
+        def fetch(url, h=None):
+            if "awesomeapi" in url:
+                return {"_http_error": 429, "_body": "limit"}
+            if "yahoo" in url:
+                self.assertIn("Mozilla", h["User-Agent"])
+                return YAHOO
+            raise AssertionError(url)
+        ref = rota.reference_rate(fetch)
+        self.assertEqual(ref["rate"], Decimal("5.7034"))
+        self.assertIn("Yahoo", ref["source"])
+
+    def test_falls_back_to_coinbase(self):
+        def fetch(url, h=None):
+            if "coinbase" in url:
+                return COINBASE
+            raise RuntimeError("down")
+        ref = rota.reference_rate(fetch)
+        self.assertEqual(ref["rate"], Decimal("5.7009"))
+        self.assertIn("Coinbase", ref["source"])
+
+    def test_implausible_rate_is_skipped(self):
+        def fetch(url, h=None):
+            if "awesomeapi" in url:
+                return {"USDBRL": {"bid": "0", "ask": "0", "create_date": "x"}}
+            if "yahoo" in url:
+                return YAHOO
+            raise AssertionError(url)
+        self.assertIn("Yahoo", rota.reference_rate(fetch)["source"])
+
     def test_falls_back_to_ptax_and_skips_empty_days(self):
         calls = []
 
         def fetch(url, h=None):
-            calls.append(url)
-            if "awesomeapi" in url:
+            if "olinda" not in url:
                 raise RuntimeError("down")
-            return PTAX if len(calls) >= 3 else {"value": []}
+            calls.append(url)
+            return PTAX if len(calls) >= 2 else {"value": []}
 
         ref = rota.reference_rate(fetch, today=datetime(2026, 12, 6, tzinfo=timezone.utc))
         self.assertEqual(ref["rate"], Decimal("5.6062"))
         self.assertIn("PTAX", ref["source"])
-        self.assertIn("12-05-2026", calls[2])
+        self.assertIn("12-05-2026", calls[1])
 
     def test_raises_when_nothing(self):
         def fetch(url, h=None):
-            if "awesomeapi" in url:
+            if "olinda" not in url:
                 raise RuntimeError("down")
             return {"value": []}
         with self.assertRaises(RuntimeError):

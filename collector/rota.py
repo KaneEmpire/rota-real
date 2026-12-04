@@ -81,12 +81,42 @@ def parse_ptax(doc: dict) -> dict | None:
     return {"rate": mid, "source": "PTAX (Banco Central)", "time": q["dataHoraCotacao"]}
 
 
+BRT = timezone(timedelta(hours=-3))
+
+
+def parse_yahoo(doc: dict) -> dict:
+    meta = doc["chart"]["result"][0]["meta"]
+    when = datetime.fromtimestamp(int(meta["regularMarketTime"]), BRT).strftime("%Y-%m-%d %H:%M:%S")
+    return {"rate": Decimal(str(meta["regularMarketPrice"])), "source": "Dólar comercial (Yahoo Finance)", "time": when}
+
+
+def parse_coinbase(doc: dict) -> dict:
+    rate = Decimal(doc["data"]["rates"]["BRL"])
+    when = datetime.now(BRT).strftime("%Y-%m-%d %H:%M:%S")
+    return {"rate": rate, "source": "Dólar comercial (Coinbase)", "time": when}
+
+
+BROWSER_UA = {"User-Agent": "Mozilla/5.0 (compatible; rota-real/0.1)"}
+LIVE_SOURCES = [  # tried in order; PTAX is the last resort
+    (AWESOME_URL, None, parse_awesome),
+    ("https://query1.finance.yahoo.com/v8/finance/chart/BRL=X?interval=1m&range=1d", BROWSER_UA, parse_yahoo),
+    ("https://api.coinbase.com/v2/exchange-rates?currency=USD", None, parse_coinbase),
+]
+
+
+def plausible(ref: dict) -> bool:
+    return Decimal(3) < ref["rate"] < Decimal(10)
+
+
 def reference_rate(fetch=fetch_json, today: datetime | None = None) -> dict:
-    """Live commercial dollar mid; falls back to the latest PTAX."""
-    try:
-        return parse_awesome(fetch(AWESOME_URL))
-    except Exception:  # noqa: BLE001 - any failure falls back to PTAX
-        pass
+    """Live commercial dollar mid from the first source that answers; falls back to the latest PTAX."""
+    for url, headers, parse in LIVE_SOURCES:
+        try:
+            ref = parse(fetch(url, headers) if headers else fetch(url))
+            if plausible(ref):
+                return ref
+        except Exception:  # noqa: BLE001 - try the next source
+            continue
     day = today or datetime.now(timezone.utc)
     for back in range(7):
         d = (day - timedelta(days=back)).strftime("%m-%d-%Y")
