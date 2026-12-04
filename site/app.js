@@ -63,6 +63,40 @@
     }
   }
 
+  function renderDollar() {
+    const card = $("dollar-card");
+    if (!data.exchanges) { card.hidden = true; return; }
+    const opts = [];
+    for (const q of data.quotes.filter((x) => x.kind === "sell" && x.size_brl === size)) {
+      opts.push({ label: `${q.from} → USDC`, where: chainName(q.chain), onchain: true,
+        usd: q.status === "ok" ? q.amount_out : null, status: q.status });
+    }
+    for (const e of data.exchanges.filter((x) => x.size_brl === size)) {
+      opts.push({ label: `${e.asset}`, where: e.name, onchain: false,
+        usd: e.status === "ok" ? e.usd_out : null, status: e.status });
+    }
+    const good = opts.filter((o) => o.usd !== null).sort((a, b) => b.usd - a.usd);
+    const bad = opts.filter((o) => o.usd === null);
+    const best = good[0];
+    $("dollar-in").textContent = sizeLabel(size);
+    $("dollar").innerHTML = good.concat(bad).map((o) => {
+      const tag = o.onchain ? '<span class="kind on">onchain</span>' : '<span class="kind ex">corretora</span>';
+      let right, out = "—";
+      if (o.usd === null) {
+        right = o.status === "error" ? '<span class="pill n">indisponível</span>'
+          : o.status === "no_route" ? '<span class="pill n">sem rota</span>' : '<span class="pill b">sem liquidez</span>';
+      } else {
+        const price = size / o.usd;
+        out = `${usd(o.usd)} <small>R$ ${price.toLocaleString("pt-BR", { minimumFractionDigits: 4, maximumFractionDigits: 4 })} por dólar</small>`;
+        const diff = (o.usd / best.usd - 1) * 100;
+        right = o === best ? '<span class="pill g">mais barato</span>' : `<span class="pill ${diff >= -0.5 ? "g" : diff >= -2 ? "w" : "b"}">${pct(diff)}</span>`;
+      }
+      return `<div class="row${o === best ? " best" : ""}">
+        <div class="coin">${esc(o.where)}${tag}<small>${esc(o.label)}</small></div>
+        <div class="out">${out}</div>${right}</div>`;
+    }).join("");
+  }
+
   function renderMatrix() {
     const swaps = data.quotes.filter((q) => q.kind === "swap" && q.size_brl === size);
     const chains = [...new Set(swaps.map((q) => q.chain))];
@@ -104,7 +138,7 @@
     }).join("");
   }
 
-  function render() { renderMeta(); renderSizes(); renderInsight(); renderSide("buy"); renderSide("sell"); renderMatrix(); }
+  function render() { renderMeta(); renderSizes(); renderInsight(); renderDollar(); renderSide("buy"); renderSide("sell"); renderMatrix(); }
 
   fetch("data/quotes.json?t=" + Date.now(), { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })

@@ -245,6 +245,55 @@ def run_job(job: dict, cfg: dict, ref_rate: Decimal, fetch=fetch_json) -> dict:
     return row
 
 
+# ---------------------------------------------------------------- exchanges (buy dollar with reais)
+
+EXCHANGES = [
+    {"name": "Mercado Bitcoin", "asset": "USDT",
+     "url": "https://api.mercadobitcoin.net/api/v4/USDT-BRL/orderbook?limit=1000", "asks": lambda d: d["asks"]},
+    {"name": "Mercado Bitcoin", "asset": "USDC",
+     "url": "https://api.mercadobitcoin.net/api/v4/USDC-BRL/orderbook?limit=1000", "asks": lambda d: d["asks"]},
+    {"name": "Binance", "asset": "USDT",
+     "url": "https://data-api.binance.vision/api/v3/depth?symbol=USDTBRL&limit=1000", "asks": lambda d: d["asks"]},
+    {"name": "OKX", "asset": "USDT",
+     "url": "https://www.okx.com/api/v5/market/books?instId=USDT-BRL&sz=400", "asks": lambda d: d["data"][0]["asks"]},
+    {"name": "Foxbit", "asset": "USDT",
+     "url": "https://api.foxbit.com.br/rest/v3/markets/usdtbrl/orderbook?depth=100", "asks": lambda d: d["asks"]},
+]
+
+
+def vwap_buy(asks, brl: Decimal):
+    """Spend `brl` reais against an ask book [[price, qty], ...]. Returns dollars received, or None if too thin."""
+    left, got = Decimal(brl), Decimal(0)
+    for level in sorted(asks, key=lambda a: Decimal(str(a[0]))):
+        price, qty = Decimal(str(level[0])), Decimal(str(level[1]))
+        cost = price * qty
+        if cost >= left:
+            return got + left / price
+        got += qty
+        left -= cost
+    return None
+
+
+def collect_exchanges(sizes, fetch=fetch_json) -> list[dict]:
+    rows = []
+    for ex in EXCHANGES:
+        try:
+            asks = ex["asks"](fetch(ex["url"], BROWSER_UA))
+            if not asks:
+                raise ValueError("empty book")
+        except Exception as e:  # noqa: BLE001 - one exchange failing must not stop the run
+            rows += [{"name": ex["name"], "asset": ex["asset"], "size_brl": int(s), "usd_out": None,
+                      "price": None, "status": "error", "reason": str(e)[:80]} for s in sizes]
+            continue
+        for s in sizes:
+            usd = vwap_buy(asks, Decimal(s))
+            rows.append({"name": ex["name"], "asset": ex["asset"], "size_brl": int(s),
+                         "usd_out": None if usd is None else float(round(usd, 4)),
+                         "price": None if usd is None else float(round(Decimal(s) / usd, 4)),
+                         "status": "ok" if usd is not None else "thin"})
+    return rows
+
+
 def collect(cfg: dict | None = None, fetch=fetch_json, pause: float = 0.35, now: datetime | None = None) -> dict:
     cfg = cfg or load_config()
     ref = reference_rate(fetch, today=now)
@@ -263,4 +312,5 @@ def collect(cfg: dict | None = None, fetch=fetch_json, pause: float = 0.35, now:
         "chains": {k: v["label"] for k, v in cfg["chains"].items()},
         "coins": coins,
         "quotes": rows,
+        "exchanges": collect_exchanges(cfg["sizes_brl"], fetch),
     }

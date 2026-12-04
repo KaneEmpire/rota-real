@@ -23,6 +23,15 @@
 
   <section class="insight" id="insight"></section>
 
+  <section class="card" id="dollar-card">
+    <div class="card-head">
+      <h2>Comprar dólar: onchain ou corretora?</h2>
+      <p>Quantos dólares digitais você recebe gastando <span id="dollar-in"></span>. Onchain = vender uma stablecoin de real por USDC; corretora = comprar USDT/USDC no livro de ofertas.</p>
+    </div>
+    <div class="rows" id="dollar"></div>
+    <p class="note">Antes das taxas que não aparecem aqui: onchain, o custo de conseguir a stablecoin de real (PIX com o emissor) e o gás; nas corretoras, a taxa de negociação e a de saque.</p>
+  </section>
+
   <section class="card">
     <div class="card-head">
       <h2>Comprar reais com USDC</h2>
@@ -62,7 +71,8 @@
       <li><b>Valor justo:</b> 1 real digital = R$ 1; 1 USDC = 1 dólar comercial (<span id="ref-src"></span>).</li>
       <li><b>Diferença:</b> quanto você recebe a mais (+) ou a menos (−) que o valor justo, já com a taxa das pools e o impacto do tamanho da ordem. Não inclui a taxa de rede (gás).</li>
       <li><b>Sem liquidez:</b> a rota perde mais de 5%. Na prática, não há dinheiro suficiente nas pools para esse tamanho.</li>
-      <li><b>Fontes:</b> cotações de KyberSwap (Polygon e Base) e Jupiter (Solana), atualizadas a cada ~15 minutos.</li>
+      <li><b>Fontes:</b> cotações de KyberSwap (Polygon e Base) e Jupiter (Solana); livros de ofertas públicos de Mercado Bitcoin, Binance, OKX e Foxbit. Atualizado a cada ~15 minutos.</li>
+      <li><b>Comprar dólar:</b> a diferença mostra quantos dólares a menos cada opção entrega em relação à mais barata, no tamanho escolhido.</li>
     </ul>
   </section>
 </main>

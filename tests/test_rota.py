@@ -149,6 +149,37 @@ class Jobs(unittest.TestCase):
         self.assertEqual(job["amount_in"], Decimal(200))
 
 
+class Exchanges(unittest.TestCase):
+    ASKS = [["5.80", "100"], ["5.79", "100"], ["5.81", "1000"]]  # unsorted on purpose
+
+    def test_vwap_within_first_level(self):
+        self.assertEqual(rota.vwap_buy(self.ASKS, Decimal("579")), Decimal(100))
+
+    def test_vwap_walks_levels(self):
+        # 100 @5.79 (579) + 100 @5.80 (580) + 58.1 / 5.81 = 10 -> 210
+        self.assertEqual(rota.vwap_buy(self.ASKS, Decimal("1217.1")), Decimal(210))
+
+    def test_vwap_too_thin(self):
+        self.assertIsNone(rota.vwap_buy(self.ASKS, Decimal("100000")))
+
+    def test_collect_exchanges_formats_and_errors(self):
+        books = {"mercadobitcoin": {"asks": self.ASKS}, "binance": {"asks": self.ASKS},
+                 "okx": {"data": [{"asks": [["5.79", "100", "0", "1"]]}]}}
+
+        def fetch(url, h=None):
+            for k, v in books.items():
+                if k in url:
+                    return v
+            raise RuntimeError("blocked")
+        rows = rota.collect_exchanges([579, 1e9], fetch)
+        by = {(r["name"], r["asset"], r["size_brl"]): r for r in rows}
+        self.assertEqual(by[("OKX", "USDT", 579)]["usd_out"], 100.0)
+        self.assertEqual(by[("OKX", "USDT", 579)]["price"], 5.79)
+        self.assertEqual(by[("Binance", "USDT", 1000000000)]["status"], "thin")
+        self.assertEqual(by[("Foxbit", "USDT", 579)]["status"], "error")
+        self.assertEqual(len(rows), len(rota.EXCHANGES) * 2)
+
+
 class RunAndCollect(unittest.TestCase):
     def fake_fetch(self, url, h=None):
         if "awesomeapi" in url:
