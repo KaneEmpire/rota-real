@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T09:13:31+00:00",
+ "generated_at": "2026-12-27T16:13:45+00:00",
  "reference": {
-  "rate": 5.6436,
+  "rate": 5.6487,
   "source": "Dólar comercial (Yahoo Finance)",
-  "time": "2026-12-26 07:58:13"
+  "time": "2026-12-27 13:12:10"
  },
  "sizes_brl": [
   1000,
@@ -114,10 +114,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1012.251928,
-   "gap_pct": 1.225,
+   "amount_out": 1012.874316,
+   "gap_pct": 1.287,
    "route": [
     "Uniswap v3"
    ],
@@ -131,12 +131,10 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 174.92705,
-   "gap_pct": -1.278,
+   "amount_out": 174.596906,
+   "gap_pct": -1.375,
    "route": [
-    "Curve Stable NG",
-    "Uniswap v3",
-    "Uniswap v4"
+    "Uniswap v3"
    ],
    "status": "ok"
   },
@@ -146,10 +144,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1009.712679,
-   "gap_pct": 0.971,
+   "amount_out": 1009.863515,
+   "gap_pct": 0.986,
    "route": [
     "Nabla"
    ],
@@ -163,11 +161,12 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 95.66785,
-   "gap_pct": -46.009,
+   "amount_out": 164.543922,
+   "gap_pct": -7.054,
    "route": [
     "Curve Stable NG",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Aerodrome CL"
    ],
    "status": "thin"
   },
@@ -177,13 +176,13 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1014.043446,
-   "gap_pct": 1.404,
+   "amount_out": 1014.670668,
+   "gap_pct": 1.467,
    "route": [
-    "Uniswap v3",
-    "Curve Stable NG"
+    "Uniswap v4",
+    "Uniswap v3"
    ],
    "status": "ok"
   },
@@ -195,11 +194,12 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 174.617589,
-   "gap_pct": -1.453,
+   "amount_out": 174.21053,
+   "gap_pct": -1.594,
    "route": [
     "Uniswap v3",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -209,10 +209,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1017.417098,
-   "gap_pct": 1.742,
+   "amount_out": 1015.929952,
+   "gap_pct": 1.593,
    "route": [
     "Aerodrome CL",
     "Hydrex V4"
@@ -227,10 +227,9 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 173.808504,
-   "gap_pct": -1.909,
+   "amount_out": 173.741604,
+   "gap_pct": -1.859,
    "route": [
-    "Uniswap v4",
     "Hydrex V4",
     "Aerodrome CL"
    ],
@@ -242,7 +241,7 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "jupiter",
    "amount_out": null,
    "gap_pct": null,
@@ -270,10 +269,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRLV",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1008.62728,
-   "gap_pct": 0.863,
+   "amount_out": 1008.473911,
+   "gap_pct": 0.847,
    "route": [
     "Uniswap v4"
    ],
@@ -287,8 +286,8 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 174.824168,
-   "gap_pct": -1.336,
+   "amount_out": 174.692252,
+   "gap_pct": -1.322,
    "route": [
     "Uniswap v4"
    ],
@@ -300,10 +299,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRL1",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1001.609931,
-   "gap_pct": 0.161,
+   "amount_out": 1002.231631,
+   "gap_pct": 0.223,
    "route": [
     "Uniswap v3"
    ],
@@ -317,8 +316,8 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 175.124375,
-   "gap_pct": -1.167,
+   "amount_out": 174.858497,
+   "gap_pct": -1.228,
    "route": [
     "Uniswap v3"
    ],
@@ -330,10 +329,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1009.361836,
-   "gap_pct": 0.936,
+   "amount_out": 1010.357137,
+   "gap_pct": 1.036,
    "route": [
     "Uniswap v3",
     "Uniswap v4"
@@ -348,11 +347,10 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 175.316047,
-   "gap_pct": -1.059,
+   "amount_out": 174.924316,
+   "gap_pct": -1.191,
    "route": [
-    "Uniswap v4",
-    "Uniswap v3"
+    "Uniswap v4"
    ],
    "status": "ok"
   },
@@ -362,12 +360,13 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "kyber",
-   "amount_out": 1010.887849,
-   "gap_pct": 1.089,
+   "amount_out": 1010.259621,
+   "gap_pct": 1.026,
    "route": [
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Uniswap v4"
    ],
    "status": "ok"
   },
@@ -379,9 +378,10 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 175.125163,
-   "gap_pct": -1.166,
+   "amount_out": 174.977695,
+   "gap_pct": -1.16,
    "route": [
+    "Aerodrome CL",
     "Uniswap v4"
    ],
    "status": "ok"
@@ -392,10 +392,10 @@
    "size_brl": 1000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 177.191863,
+   "amount_in": 177.031883,
    "engine": "jupiter",
-   "amount_out": 1009.143592,
-   "gap_pct": 0.914,
+   "amount_out": 1009.046879,
+   "gap_pct": 0.905,
    "route": [
     "Meteora DLMM"
    ],
@@ -409,8 +409,8 @@
    "to": "USDC",
    "amount_in": 1000.0,
    "engine": "jupiter",
-   "amount_out": 174.993641,
-   "gap_pct": -1.241,
+   "amount_out": 174.503767,
+   "gap_pct": -1.428,
    "route": [
     "Meteora DLMM"
    ],
@@ -424,10 +424,10 @@
    "to": "BRZ",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1001.768205,
-   "gap_pct": 0.177,
+   "amount_out": 1001.628084,
+   "gap_pct": 0.163,
    "route": [
-    "Curve Stable NG"
+    "Uniswap v3"
    ],
    "status": "ok"
   },
@@ -439,7 +439,7 @@
    "to": "BRL1",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 989.510253,
+   "amount_out": 989.506175,
    "gap_pct": -1.049,
    "route": [
     "Uniswap v3"
@@ -454,222 +454,221 @@
    "to": "BRS",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 997.229648,
-   "gap_pct": -0.277,
-   "route": [
-    "Uniswap v4",
-    "Curve Stable NG"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLA",
-   "to": "BRZ",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 982.740899,
-   "gap_pct": -1.726,
-   "route": [
-    "Curve Stable NG",
-    "Uniswap v4",
-    "Aerodrome CL",
-    "Hydrex V4"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLA",
-   "to": "BRLV",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 545.026622,
-   "gap_pct": -45.497,
-   "route": [
-    "Curve Stable NG",
-    "Uniswap v4"
-   ],
-   "status": "thin"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLA",
-   "to": "BRS",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 767.405492,
-   "gap_pct": -23.259,
-   "route": [
-    "Curve Stable NG",
-    "Uniswap v4"
-   ],
-   "status": "thin"
-  },
-  {
-   "kind": "swap",
-   "chain": "polygon",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRLA",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 997.617913,
-   "gap_pct": -0.238,
-   "route": [
-    "Uniswap v3",
-    "Uniswap v4"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "polygon",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRL1",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 987.088008,
-   "gap_pct": -1.291,
-   "route": [
-    "Uniswap v3",
-    "Uniswap v4"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "polygon",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRS",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 995.357089,
-   "gap_pct": -0.464,
-   "route": [
-    "Uniswap v4"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRLA",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 990.459479,
-   "gap_pct": -0.954,
-   "route": [
-    "Uniswap v4",
-    "Hydrex V4",
-    "Aerodrome CL",
-    "Nabla"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRLV",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 989.401684,
-   "gap_pct": -1.06,
-   "route": [
-    "Uniswap v4",
-    "Hydrex V4",
-    "Aerodrome CL"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRS",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 992.609565,
-   "gap_pct": -0.739,
-   "route": [
-    "Uniswap v4",
-    "Curve Stable NG"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "solana",
-   "size_brl": 1000,
-   "from": "BRZ",
-   "to": "BRS",
-   "amount_in": 1000.0,
-   "engine": "jupiter",
-   "amount_out": null,
-   "gap_pct": null,
-   "route": [],
-   "status": "no_route",
-   "reason": "No routes found"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLV",
-   "to": "BRLA",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 996.913805,
-   "gap_pct": -0.309,
-   "route": [
-    "Uniswap v4",
-    "Nabla",
-    "Curve Stable NG"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLV",
-   "to": "BRZ",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 1003.831408,
-   "gap_pct": 0.383,
-   "route": [
-    "Uniswap v4",
-    "Aerodrome CL",
-    "Hydrex V4"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "base",
-   "size_brl": 1000,
-   "from": "BRLV",
-   "to": "BRS",
-   "amount_in": 1000.0,
-   "engine": "kyber",
-   "amount_out": 997.379615,
+   "amount_out": 997.383654,
    "gap_pct": -0.262,
    "route": [
     "Uniswap v4",
+    "Uniswap v3"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLA",
+   "to": "BRZ",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 781.162997,
+   "gap_pct": -21.884,
+   "route": [
+    "Curve Stable NG"
+   ],
+   "status": "thin"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLA",
+   "to": "BRLV",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 930.780137,
+   "gap_pct": -6.922,
+   "route": [
+    "Curve Stable NG",
+    "Uniswap v4",
+    "Aerodrome CL"
+   ],
+   "status": "thin"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLA",
+   "to": "BRS",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 542.01881,
+   "gap_pct": -45.798,
+   "route": [
+    "Curve Stable NG",
+    "Uniswap v4",
+    "Aerodrome CL"
+   ],
+   "status": "thin"
+  },
+  {
+   "kind": "swap",
+   "chain": "polygon",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRLA",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 997.614465,
+   "gap_pct": -0.239,
+   "route": [
+    "Curve Stable NG"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "polygon",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRL1",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 987.149196,
+   "gap_pct": -1.285,
+   "route": [
+    "Curve Stable NG",
+    "Uniswap v3"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "polygon",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRS",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 995.485723,
+   "gap_pct": -0.451,
+   "route": [
+    "Uniswap v4"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRLA",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 990.87411,
+   "gap_pct": -0.913,
+   "route": [
+    "Hydrex V4",
+    "Aerodrome CL",
+    "Nabla"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRLV",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 989.765268,
+   "gap_pct": -1.023,
+   "route": [
+    "Hydrex V4",
+    "Aerodrome CL",
+    "Uniswap v4"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRS",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 991.697443,
+   "gap_pct": -0.83,
+   "route": [
+    "Hydrex V4",
+    "Uniswap v4",
+    "Aerodrome CL"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "solana",
+   "size_brl": 1000,
+   "from": "BRZ",
+   "to": "BRS",
+   "amount_in": 1000.0,
+   "engine": "jupiter",
+   "amount_out": null,
+   "gap_pct": null,
+   "route": [],
+   "status": "no_route",
+   "reason": "No routes found"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLV",
+   "to": "BRLA",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 996.536821,
+   "gap_pct": -0.346,
+   "route": [
+    "Uniswap v4",
+    "Nabla",
+    "Curve Stable NG"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLV",
+   "to": "BRZ",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 1002.983408,
+   "gap_pct": 0.298,
+   "route": [
+    "Uniswap v4",
+    "Curve Stable NG",
+    "Aerodrome CL",
+    "Hydrex V4"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "base",
+   "size_brl": 1000,
+   "from": "BRLV",
+   "to": "BRS",
+   "amount_in": 1000.0,
+   "engine": "kyber",
+   "amount_out": 996.913803,
+   "gap_pct": -0.309,
+   "route": [
+    "Uniswap v4",
     "Aerodrome CL"
    ],
    "status": "ok"
@@ -682,8 +681,8 @@
    "to": "BRLA",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1001.505935,
-   "gap_pct": 0.151,
+   "amount_out": 1001.503319,
+   "gap_pct": 0.15,
    "route": [
     "Uniswap v3"
    ],
@@ -697,11 +696,10 @@
    "to": "BRZ",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1003.279133,
-   "gap_pct": 0.328,
+   "amount_out": 1003.134813,
+   "gap_pct": 0.313,
    "route": [
-    "Uniswap v3",
-    "Curve Stable NG"
+    "Uniswap v3"
    ],
    "status": "ok"
   },
@@ -713,8 +711,8 @@
    "to": "BRS",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 998.32123,
-   "gap_pct": -0.168,
+   "amount_out": 998.671481,
+   "gap_pct": -0.133,
    "route": [
     "Uniswap v3",
     "Uniswap v4"
@@ -729,11 +727,11 @@
    "to": "BRLA",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1001.85054,
-   "gap_pct": 0.185,
+   "amount_out": 1001.551796,
+   "gap_pct": 0.155,
    "route": [
     "Uniswap v4",
-    "Uniswap v3"
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -745,8 +743,8 @@
    "to": "BRZ",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1004.001661,
-   "gap_pct": 0.4,
+   "amount_out": 1003.792879,
+   "gap_pct": 0.379,
    "route": [
     "Uniswap v4"
    ],
@@ -760,8 +758,8 @@
    "to": "BRL1",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 991.338788,
-   "gap_pct": -0.866,
+   "amount_out": 990.737211,
+   "gap_pct": -0.926,
    "route": [
     "Uniswap v4",
     "Uniswap v3"
@@ -776,9 +774,10 @@
    "to": "BRLA",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 997.941141,
-   "gap_pct": -0.206,
+   "amount_out": 998.15213,
+   "gap_pct": -0.185,
    "route": [
+    "Aerodrome CL",
     "Uniswap v4",
     "Nabla"
    ],
@@ -792,11 +791,12 @@
    "to": "BRZ",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 1005.62563,
-   "gap_pct": 0.563,
+   "amount_out": 1004.269053,
+   "gap_pct": 0.427,
    "route": [
-    "Uniswap v4",
     "Aerodrome CL",
+    "Uniswap v4",
+    "Curve Stable NG",
     "Hydrex V4"
    ],
    "status": "ok"
@@ -809,9 +809,10 @@
    "to": "BRLV",
    "amount_in": 1000.0,
    "engine": "kyber",
-   "amount_out": 996.87995,
-   "gap_pct": -0.312,
+   "amount_out": 996.796875,
+   "gap_pct": -0.32,
    "route": [
+    "Aerodrome CL",
     "Uniswap v4"
    ],
    "status": "ok"
@@ -836,13 +837,14 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 50555.274076,
-   "gap_pct": 1.111,
+   "amount_out": 50572.852594,
+   "gap_pct": 1.146,
    "route": [
     "Uniswap v3",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -854,12 +856,12 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8728.505498,
-   "gap_pct": -1.48,
+   "amount_out": 8716.017977,
+   "gap_pct": -1.532,
    "route": [
-    "Curve Stable NG",
     "Uniswap v3",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -869,10 +871,10 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 49097.691935,
-   "gap_pct": -1.805,
+   "amount_out": 49056.138056,
+   "gap_pct": -1.888,
    "route": [
     "Nabla",
     "Aerodrome CL 2"
@@ -887,12 +889,11 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 272.529891,
-   "gap_pct": -96.924,
+   "amount_out": 95.208768,
+   "gap_pct": -98.924,
    "route": [
     "Curve Stable NG",
-    "Uniswap v4",
-    "Aerodrome CL"
+    "Uniswap v4"
    ],
    "status": "thin"
   },
@@ -902,14 +903,15 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 50636.041852,
-   "gap_pct": 1.272,
+   "amount_out": 50658.534834,
+   "gap_pct": 1.317,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "Curve Stable NG"
+    "Curve Stable NG",
+    "Curve Twocrypto NG"
    ],
    "status": "ok"
   },
@@ -921,12 +923,11 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8707.806307,
-   "gap_pct": -1.713,
+   "amount_out": 8693.613109,
+   "gap_pct": -1.785,
    "route": [
-    "Uniswap v3",
     "Curve Stable NG",
-    "Curve Twocrypto NG",
+    "Uniswap v3",
     "Uniswap v4"
    ],
    "status": "ok"
@@ -937,10 +938,10 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 50070.972426,
-   "gap_pct": 0.142,
+   "amount_out": 49948.629302,
+   "gap_pct": -0.103,
    "route": [
     "Aerodrome CL",
     "Uniswap v4",
@@ -957,13 +958,13 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8196.887555,
-   "gap_pct": -7.48,
+   "amount_out": 8041.836699,
+   "gap_pct": -9.148,
    "route": [
-    "Uniswap v4",
     "Hydrex V4",
     "Curve Stable NG",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Uniswap v4"
    ],
    "status": "thin"
   },
@@ -973,7 +974,7 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "jupiter",
    "amount_out": null,
    "gap_pct": null,
@@ -1001,10 +1002,10 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRLV",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 48295.813274,
-   "gap_pct": -3.408,
+   "amount_out": 48265.896788,
+   "gap_pct": -3.468,
    "route": [
     "Uniswap v4",
     "Aerodrome CL 2"
@@ -1019,13 +1020,15 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 3160.426461,
-   "gap_pct": -64.328,
+   "amount_out": 3136.390046,
+   "gap_pct": -64.567,
    "route": [
     "Uniswap v4",
     "Aerodrome CL 2",
     "Curve Stable NG",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Kyberswap Limit Order V2",
+    "Lunarbase"
    ],
    "status": "thin"
   },
@@ -1035,16 +1038,16 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRL1",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 9406.212382,
-   "gap_pct": -81.188,
+   "amount_out": 9418.416322,
+   "gap_pct": -81.163,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
+    "Ramses V3",
     "Dodo Dpp",
-    "Uniswap v2",
-    "QuickSwap v3"
+    "Uniswap v2"
    ],
    "status": "thin"
   },
@@ -1056,13 +1059,13 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 2156.6294,
-   "gap_pct": -75.658,
+   "amount_out": 2477.040253,
+   "gap_pct": -72.016,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "Dodo Dpp",
-    "QuickSwap v3"
+    "Kyberswap Limit Order V2",
+    "Dodo Dpp"
    ],
    "status": "thin"
   },
@@ -1072,13 +1075,13 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 50190.187138,
-   "gap_pct": 0.38,
+   "amount_out": 50394.863947,
+   "gap_pct": 0.79,
    "route": [
-    "Uniswap v3",
     "Uniswap v4",
+    "Uniswap v3",
     "QuickSwap v3"
    ],
    "status": "ok"
@@ -1091,8 +1094,8 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8706.447944,
-   "gap_pct": -1.729,
+   "amount_out": 8728.557808,
+   "gap_pct": -1.39,
    "route": [
     "Uniswap v4",
     "Uniswap v3"
@@ -1105,13 +1108,13 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "kyber",
-   "amount_out": 50434.893073,
-   "gap_pct": 0.87,
+   "amount_out": 50437.51498,
+   "gap_pct": 0.875,
    "route": [
-    "Aerodrome CL",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Aerodrome CL"
    ],
    "status": "ok"
   },
@@ -1123,7 +1126,7 @@
    "to": "USDC",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8735.142465,
+   "amount_out": 8727.243516,
    "gap_pct": -1.405,
    "route": [
     "Uniswap v4",
@@ -1137,10 +1140,10 @@
    "size_brl": 50000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 8859.593167,
+   "amount_in": 8851.594172,
    "engine": "jupiter",
-   "amount_out": 50416.97695,
-   "gap_pct": 0.834,
+   "amount_out": 50384.746629,
+   "gap_pct": 0.769,
    "route": [
     "Meteora DLMM"
    ],
@@ -1168,11 +1171,11 @@
    "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 50076.985056,
-   "gap_pct": 0.154,
+   "amount_out": 50073.263901,
+   "gap_pct": 0.147,
    "route": [
-    "Curve Stable NG",
-    "Uniswap v3"
+    "Uniswap v3",
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -1184,14 +1187,14 @@
    "to": "BRL1",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 8589.337824,
-   "gap_pct": -82.821,
+   "amount_out": 8672.052229,
+   "gap_pct": -82.656,
    "route": [
     "Uniswap v3",
-    "Curve Stable NG",
     "Uniswap v4",
-    "Dodo Dpp",
-    "Uniswap v2"
+    "Uniswap v2",
+    "Ramses V3",
+    "Dodo Dpp"
    ],
    "status": "thin"
   },
@@ -1203,12 +1206,12 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 49468.82308,
-   "gap_pct": -1.062,
+   "amount_out": 49639.340062,
+   "gap_pct": -0.721,
    "route": [
     "Uniswap v4",
-    "Curve Stable NG",
-    "Uniswap v3"
+    "Uniswap v3",
+    "Curve Stable NG"
    ],
    "status": "ok"
   },
@@ -1220,13 +1223,14 @@
    "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 2100.935943,
-   "gap_pct": -95.798,
+   "amount_out": 2072.950463,
+   "gap_pct": -95.854,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
     "Aerodrome CL",
-    "Hydrex V4"
+    "Hydrex V4",
+    "Aerodrome CL 2"
    ],
    "status": "thin"
   },
@@ -1238,8 +1242,8 @@
    "to": "BRLV",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 546.427187,
-   "gap_pct": -98.907,
+   "amount_out": 542.822415,
+   "gap_pct": -98.914,
    "route": [
     "Curve Stable NG",
     "Uniswap v4"
@@ -1254,11 +1258,13 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 773.124451,
-   "gap_pct": -98.454,
+   "amount_out": 1433.056976,
+   "gap_pct": -97.134,
    "route": [
     "Curve Stable NG",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Aerodrome CL",
+    "Aerodrome CL 2"
    ],
    "status": "thin"
   },
@@ -1270,12 +1276,11 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 49859.505324,
-   "gap_pct": -0.281,
+   "amount_out": 49863.578085,
+   "gap_pct": -0.273,
    "route": [
-    "Uniswap v3",
     "Curve Stable NG",
-    "Uniswap v4"
+    "Uniswap v3"
    ],
    "status": "ok"
   },
@@ -1287,11 +1292,11 @@
    "to": "BRL1",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 10457.643753,
-   "gap_pct": -79.085,
+   "amount_out": 10460.578983,
+   "gap_pct": -79.079,
    "route": [
-    "Uniswap v3",
     "Curve Stable NG",
+    "Uniswap v3",
     "Uniswap v4",
     "Dodo Dpp",
     "Uniswap v2"
@@ -1306,11 +1311,11 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 49341.287292,
-   "gap_pct": -1.317,
+   "amount_out": 49512.975476,
+   "gap_pct": -0.974,
    "route": [
-    "Uniswap v3",
     "Curve Stable NG",
+    "Uniswap v3",
     "Uniswap v4"
    ],
    "status": "ok"
@@ -1323,13 +1328,13 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 45376.76622,
-   "gap_pct": -9.246,
+   "amount_out": 44401.688351,
+   "gap_pct": -11.197,
    "route": [
-    "Uniswap v4",
     "Hydrex V4",
     "Curve Stable NG",
     "Aerodrome CL",
+    "Uniswap v4",
     "Nabla",
     "Aerodrome CL 2"
    ],
@@ -1343,13 +1348,13 @@
    "to": "BRLV",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 44764.178906,
-   "gap_pct": -10.472,
+   "amount_out": 43949.207854,
+   "gap_pct": -12.102,
    "route": [
-    "Uniswap v4",
     "Hydrex V4",
-    "Aerodrome CL",
     "Curve Stable NG",
+    "Aerodrome CL",
+    "Uniswap v4",
     "Aerodrome CL 2"
    ],
    "status": "thin"
@@ -1362,13 +1367,13 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 46731.008145,
-   "gap_pct": -6.538,
+   "amount_out": 45831.458799,
+   "gap_pct": -8.337,
    "route": [
-    "Uniswap v4",
-    "Curve Stable NG",
     "Hydrex V4",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Uniswap v4",
+    "Curve Stable NG"
    ],
    "status": "thin"
   },
@@ -1394,8 +1399,8 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 18118.798489,
-   "gap_pct": -63.762,
+   "amount_out": 17553.968864,
+   "gap_pct": -64.892,
    "route": [
     "Uniswap v4",
     "Aerodrome CL 2",
@@ -1413,14 +1418,16 @@
    "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 18488.387386,
-   "gap_pct": -63.023,
+   "amount_out": 18344.941227,
+   "gap_pct": -63.31,
    "route": [
     "Uniswap v4",
-    "Aerodrome CL",
-    "Hydrex V4",
+    "Aerodrome CL 2",
     "Curve Stable NG",
-    "Aerodrome CL 2"
+    "Kyberswap Limit Order V2",
+    "Lunarbase",
+    "Aerodrome CL",
+    "Hydrex V4"
    ],
    "status": "thin"
   },
@@ -1432,13 +1439,16 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 18547.504995,
-   "gap_pct": -62.905,
+   "amount_out": 17857.909651,
+   "gap_pct": -64.284,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
     "Aerodrome CL 2",
-    "Curve Stable NG"
+    "Curve Stable NG",
+    "Kyberswap Limit Order V2",
+    "Lunarbase",
+    "Pancake Infinity CL"
    ],
    "status": "thin"
   },
@@ -1450,11 +1460,12 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 13131.292109,
-   "gap_pct": -73.737,
+   "amount_out": 14278.866383,
+   "gap_pct": -71.442,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
+    "Kyberswap Limit Order V2",
     "Dodo Dpp",
     "Curve Stable NG"
    ],
@@ -1468,13 +1479,13 @@
    "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 12330.193526,
-   "gap_pct": -75.34,
+   "amount_out": 14302.3888,
+   "gap_pct": -71.395,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "Dodo Dpp",
-    "Curve Stable NG"
+    "Kyberswap Limit Order V2",
+    "Dodo Dpp"
    ],
    "status": "thin"
   },
@@ -1486,11 +1497,12 @@
    "to": "BRS",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 11420.51714,
-   "gap_pct": -77.159,
+   "amount_out": 11287.110155,
+   "gap_pct": -77.426,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
+    "Kyberswap Limit Order V2",
     "Dodo Dpp"
    ],
    "status": "thin"
@@ -1503,24 +1515,8 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 49698.074753,
-   "gap_pct": -0.604,
-   "route": [
-    "Uniswap v4",
-    "Uniswap v3"
-   ],
-   "status": "ok"
-  },
-  {
-   "kind": "swap",
-   "chain": "polygon",
-   "size_brl": 50000,
-   "from": "BRS",
-   "to": "BRZ",
-   "amount_in": 50000.0,
-   "engine": "kyber",
-   "amount_out": 49782.581086,
-   "gap_pct": -0.435,
+   "amount_out": 49889.281111,
+   "gap_pct": -0.221,
    "route": [
     "Uniswap v4",
     "Uniswap v3",
@@ -1533,16 +1529,33 @@
    "chain": "polygon",
    "size_brl": 50000,
    "from": "BRS",
-   "to": "BRL1",
+   "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 9384.766402,
-   "gap_pct": -81.23,
+   "amount_out": 49978.586298,
+   "gap_pct": -0.043,
    "route": [
     "Uniswap v4",
     "Uniswap v3",
-    "Dodo Dpp",
-    "QuickSwap v3"
+    "Curve Stable NG",
+    "Curve Twocrypto NG"
+   ],
+   "status": "ok"
+  },
+  {
+   "kind": "swap",
+   "chain": "polygon",
+   "size_brl": 50000,
+   "from": "BRS",
+   "to": "BRL1",
+   "amount_in": 50000.0,
+   "engine": "kyber",
+   "amount_out": 9494.291762,
+   "gap_pct": -81.011,
+   "route": [
+    "Uniswap v4",
+    "Uniswap v3",
+    "Dodo Dpp"
    ],
    "status": "thin"
   },
@@ -1554,12 +1567,12 @@
    "to": "BRLA",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 48412.762247,
-   "gap_pct": -3.174,
+   "amount_out": 48386.612792,
+   "gap_pct": -3.227,
    "route": [
     "Uniswap v4",
-    "Aerodrome CL",
     "Nabla",
+    "Aerodrome CL",
     "Aerodrome CL 2",
     "Curve Stable NG"
    ],
@@ -1573,8 +1586,8 @@
    "to": "BRZ",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 49429.113357,
-   "gap_pct": -1.142,
+   "amount_out": 49326.344175,
+   "gap_pct": -1.347,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -1591,8 +1604,8 @@
    "to": "BRLV",
    "amount_in": 50000.0,
    "engine": "kyber",
-   "amount_out": 47633.928088,
-   "gap_pct": -4.732,
+   "amount_out": 47604.164165,
+   "gap_pct": -4.792,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -1620,14 +1633,15 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 499443.883062,
-   "gap_pct": -0.111,
+   "amount_out": 499532.326686,
+   "gap_pct": -0.094,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
     "QuickSwap v3",
+    "Sushiswap V3",
     "Curve Stable NG"
    ],
    "status": "ok"
@@ -1640,12 +1654,12 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 85368.143023,
-   "gap_pct": -3.643,
+   "amount_out": 85344.831855,
+   "gap_pct": -3.583,
    "route": [
     "Uniswap v3",
-    "Curve Stable NG",
     "Uniswap v4",
+    "Curve Stable NG",
     "Dodo Dpp"
    ],
    "status": "ok"
@@ -1656,9 +1670,9 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRLA",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 237745.991447,
+   "amount_out": 237746.973811,
    "gap_pct": -52.451,
    "route": [
     "Aerodrome CL 2",
@@ -1677,12 +1691,13 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 275.237018,
-   "gap_pct": -99.689,
+   "amount_out": 274.767133,
+   "gap_pct": -99.69,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Aerodrome CL 2"
    ],
    "status": "thin"
   },
@@ -1692,14 +1707,13 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 500024.048435,
-   "gap_pct": 0.005,
+   "amount_out": 500518.516393,
+   "gap_pct": 0.104,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "QuickSwap v3",
     "Curve Stable NG",
     "Curve Twocrypto NG"
    ],
@@ -1713,14 +1727,13 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 85138.309925,
-   "gap_pct": -3.903,
+   "amount_out": 85089.836904,
+   "gap_pct": -3.871,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
     "Curve Stable NG",
     "Curve Twocrypto NG",
-    "QuickSwap v3",
     "Dodo Dpp"
    ],
    "status": "ok"
@@ -1731,10 +1744,10 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 229678.618014,
-   "gap_pct": -54.064,
+   "amount_out": 247414.087264,
+   "gap_pct": -50.517,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -1742,7 +1755,6 @@
     "Uniswap v2",
     "Hydrex V4",
     "Scale",
-    "Forte AMM",
     "Curve Stable NG"
    ],
    "status": "thin"
@@ -1755,13 +1767,18 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 11239.964909,
-   "gap_pct": -87.313,
+   "amount_out": 10819.414547,
+   "gap_pct": -87.777,
    "route": [
     "Curve Stable NG",
+    "Uniswap v4",
     "Hydrex V4",
     "Aerodrome CL",
-    "Uniswap v4"
+    "Forte AMM",
+    "Aerodrome",
+    "Kyberswap Limit Order V2",
+    "Pancake Infinity CL",
+    "Uniswap v2"
    ],
    "status": "thin"
   },
@@ -1771,7 +1788,7 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRZ",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "jupiter",
    "amount_out": null,
    "gap_pct": null,
@@ -1799,10 +1816,10 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRLV",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 155122.940845,
-   "gap_pct": -68.975,
+   "amount_out": 155294.191323,
+   "gap_pct": -68.941,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -1819,12 +1836,16 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 2795.277124,
-   "gap_pct": -96.845,
+   "amount_out": 2887.239885,
+   "gap_pct": -96.738,
    "route": [
     "Uniswap v4",
     "Curve Stable NG",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Kyberswap Limit Order V2",
+    "Forte AMM",
+    "Pancake Infinity CL",
+    "Solidly V3"
    ],
    "status": "thin"
   },
@@ -1834,17 +1855,15 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRL1",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 10363.105652,
-   "gap_pct": -97.927,
+   "amount_out": 8112.700681,
+   "gap_pct": -98.377,
    "route": [
     "Uniswap v4",
     "Dodo Dpp",
-    "Ramses V3",
-    "Uniswap v2",
     "Uniswap v3",
-    "Sushiswap V3",
+    "Uniswap v2",
     "Dooarswap V2"
    ],
    "status": "thin"
@@ -1857,11 +1876,13 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 2380.2348,
-   "gap_pct": -97.313,
+   "amount_out": 2772.628655,
+   "gap_pct": -96.868,
    "route": [
+    "Kyberswap Limit Order V2",
     "Uniswap v4",
     "Dodo Dpp",
+    "Woofi V3",
     "Uniswap v3"
    ],
    "status": "thin"
@@ -1872,12 +1893,13 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 110100.159411,
-   "gap_pct": -77.98,
+   "amount_out": 109453.013669,
+   "gap_pct": -78.109,
    "route": [
     "Uniswap v4",
+    "Uniswap v3",
     "Uniswap v2"
    ],
    "status": "thin"
@@ -1890,8 +1912,8 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 14554.294112,
-   "gap_pct": -83.572,
+   "amount_out": 14674.620382,
+   "gap_pct": -83.421,
    "route": [
     "Uniswap v4"
    ],
@@ -1903,10 +1925,10 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "kyber",
-   "amount_out": 218221.906848,
-   "gap_pct": -56.356,
+   "amount_out": 222653.074333,
+   "gap_pct": -55.469,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -1926,14 +1948,16 @@
    "to": "USDC",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 19642.567748,
-   "gap_pct": -77.829,
+   "amount_out": 18863.497225,
+   "gap_pct": -78.689,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
     "Curve Stable NG",
-    "Iziswap",
-    "Spire Prop"
+    "Aerodrome CL 2",
+    "Sushiswap V3",
+    "Thick V3",
+    "Frontier Eclp"
    ],
    "status": "thin"
   },
@@ -1943,7 +1967,7 @@
    "size_brl": 500000,
    "from": "USDC",
    "to": "BRS",
-   "amount_in": 88595.931675,
+   "amount_in": 88515.941721,
    "engine": "jupiter",
    "amount_out": null,
    "gap_pct": null,
@@ -1973,8 +1997,8 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 500208.56989,
-   "gap_pct": 0.042,
+   "amount_out": 500179.51963,
+   "gap_pct": 0.036,
    "route": [
     "Uniswap v3",
     "Curve Stable NG"
@@ -1989,14 +2013,14 @@
    "to": "BRL1",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 6789.64533,
-   "gap_pct": -98.642,
+   "amount_out": 6795.800616,
+   "gap_pct": -98.641,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "Dodo Dpp",
-    "Uniswap v2",
     "Curve Stable NG",
+    "Uniswap v2",
+    "Dodo Dpp",
     "Dooarswap V2"
    ],
    "status": "thin"
@@ -2009,12 +2033,14 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 105811.275595,
-   "gap_pct": -78.838,
+   "amount_out": 107785.662867,
+   "gap_pct": -78.443,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
-    "Curve Stable NG"
+    "Kyberswap Limit Order V2",
+    "Curve Stable NG",
+    "Uniswap v2"
    ],
    "status": "thin"
   },
@@ -2026,12 +2052,13 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 2164.146241,
-   "gap_pct": -99.567,
+   "amount_out": 2147.616856,
+   "gap_pct": -99.57,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
     "Aerodrome CL",
+    "Aerodrome CL 2",
     "Hydrex V4"
    ],
    "status": "thin"
@@ -2044,8 +2071,8 @@
    "to": "BRLV",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 1480.835054,
-   "gap_pct": -99.704,
+   "amount_out": 1492.140465,
+   "gap_pct": -99.702,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
@@ -2061,11 +2088,14 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 772.207716,
-   "gap_pct": -99.846,
+   "amount_out": 1407.792589,
+   "gap_pct": -99.718,
    "route": [
     "Curve Stable NG",
-    "Uniswap v4"
+    "Uniswap v4",
+    "Aerodrome CL",
+    "Aerodrome CL 2",
+    "Uniswap v3"
    ],
    "status": "thin"
   },
@@ -2077,8 +2107,8 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 497404.779981,
-   "gap_pct": -0.519,
+   "amount_out": 497656.16795,
+   "gap_pct": -0.469,
    "route": [
     "Uniswap v3",
     "Curve Stable NG",
@@ -2094,15 +2124,16 @@
    "to": "BRL1",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 7055.92059,
-   "gap_pct": -98.589,
+   "amount_out": 7068.931118,
+   "gap_pct": -98.586,
    "route": [
     "Uniswap v3",
     "Uniswap v4",
     "Dodo Dpp",
     "Curve Stable NG",
     "Curve Twocrypto NG",
-    "Uniswap v2"
+    "Uniswap v2",
+    "Dooarswap V2"
    ],
    "status": "thin"
   },
@@ -2114,14 +2145,14 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 99615.091193,
-   "gap_pct": -80.077,
+   "amount_out": 100016.176578,
+   "gap_pct": -79.997,
    "route": [
     "Uniswap v3",
-    "Curve Twocrypto NG",
+    "Kyberswap Limit Order V2",
     "Curve Stable NG",
+    "Curve Twocrypto NG",
     "Uniswap v4",
-    "Sushiswap",
     "Uniswap v2"
    ],
    "status": "thin"
@@ -2134,13 +2165,14 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 62413.712519,
-   "gap_pct": -87.517,
+   "amount_out": 56010.374712,
+   "gap_pct": -88.798,
    "route": [
     "Curve Stable NG",
     "Hydrex V4",
     "Aerodrome CL",
     "Uniswap v4",
+    "Uniswap v2",
     "Aerodrome CL 2",
     "Nabla"
    ],
@@ -2154,14 +2186,15 @@
    "to": "BRLV",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 61112.650923,
-   "gap_pct": -87.777,
+   "amount_out": 54981.824651,
+   "gap_pct": -89.004,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
     "Hydrex V4",
     "Aerodrome CL",
-    "Aerodrome CL 2"
+    "Aerodrome CL 2",
+    "Uniswap v2"
    ],
    "status": "thin"
   },
@@ -2173,13 +2206,14 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 64274.792818,
-   "gap_pct": -87.145,
+   "amount_out": 57671.335008,
+   "gap_pct": -88.466,
    "route": [
     "Curve Stable NG",
     "Uniswap v4",
     "Hydrex V4",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Uniswap v2"
    ],
    "status": "thin"
   },
@@ -2205,12 +2239,14 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 16165.594215,
-   "gap_pct": -96.767,
+   "amount_out": 16261.601044,
+   "gap_pct": -96.748,
    "route": [
     "Uniswap v4",
     "Curve Stable NG",
+    "Kyberswap Limit Order V2",
     "Aerodrome CL",
+    "Forte AMM",
     "Aerodrome CL 2",
     "Nabla"
    ],
@@ -2224,13 +2260,16 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 16490.722836,
-   "gap_pct": -96.702,
+   "amount_out": 16924.991504,
+   "gap_pct": -96.615,
    "route": [
     "Uniswap v4",
     "Curve Stable NG",
     "Aerodrome CL",
-    "Hydrex V4"
+    "Hydrex V4",
+    "Kyberswap Limit Order V2",
+    "Syntropia Prop",
+    "Pancake Infinity CL"
    ],
    "status": "thin"
   },
@@ -2242,12 +2281,14 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 16501.485702,
-   "gap_pct": -96.7,
+   "amount_out": 16254.843968,
+   "gap_pct": -96.749,
    "route": [
     "Uniswap v4",
     "Curve Stable NG",
-    "Aerodrome CL"
+    "Aerodrome CL",
+    "Kyberswap Limit Order V2",
+    "Forte AMM"
    ],
    "status": "thin"
   },
@@ -2259,13 +2300,13 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 13606.040198,
-   "gap_pct": -97.279,
+   "amount_out": 14923.337778,
+   "gap_pct": -97.015,
    "route": [
+    "Kyberswap Limit Order V2",
     "Uniswap v4",
     "Uniswap v3",
-    "Dodo Dpp",
-    "Curve Stable NG"
+    "Woofi V3"
    ],
    "status": "thin"
   },
@@ -2277,13 +2318,13 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 12680.346708,
-   "gap_pct": -97.464,
+   "amount_out": 14947.578811,
+   "gap_pct": -97.01,
    "route": [
+    "Kyberswap Limit Order V2",
     "Uniswap v4",
     "Uniswap v3",
-    "Dodo Dpp",
-    "Curve Stable NG"
+    "Woofi V3"
    ],
    "status": "thin"
   },
@@ -2295,12 +2336,13 @@
    "to": "BRS",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 5848.228701,
-   "gap_pct": -98.83,
+   "amount_out": 8118.387574,
+   "gap_pct": -98.376,
    "route": [
+    "Kyberswap Limit Order V2",
     "Uniswap v4",
-    "Uniswap v3",
-    "Dodo Dpp"
+    "Woofi V3",
+    "Uniswap v3"
    ],
    "status": "thin"
   },
@@ -2312,11 +2354,12 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 83069.543144,
-   "gap_pct": -83.386,
+   "amount_out": 83803.545119,
+   "gap_pct": -83.239,
    "route": [
     "Uniswap v4",
-    "Uniswap v3"
+    "Uniswap v3",
+    "Curve Stable NG"
    ],
    "status": "thin"
   },
@@ -2328,8 +2371,8 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 83188.950104,
-   "gap_pct": -83.362,
+   "amount_out": 83916.853029,
+   "gap_pct": -83.217,
    "route": [
     "Uniswap v4",
     "Uniswap v3",
@@ -2345,13 +2388,12 @@
    "to": "BRL1",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 7926.3267,
-   "gap_pct": -98.415,
+   "amount_out": 7956.755569,
+   "gap_pct": -98.409,
    "route": [
     "Uniswap v4",
     "Uniswap v3",
-    "Dodo Dpp",
-    "Sushiswap V3"
+    "Dodo Dpp"
    ],
    "status": "thin"
   },
@@ -2363,8 +2405,8 @@
    "to": "BRLA",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 106048.002307,
-   "gap_pct": -78.79,
+   "amount_out": 103651.229265,
+   "gap_pct": -79.27,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
@@ -2382,13 +2424,12 @@
    "to": "BRZ",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 109038.407483,
-   "gap_pct": -78.192,
+   "amount_out": 105115.685471,
+   "gap_pct": -78.977,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
     "Curve Stable NG",
-    "Pancake Infinity CL",
     "Hydrex V4"
    ],
    "status": "thin"
@@ -2401,15 +2442,16 @@
    "to": "BRLV",
    "amount_in": 500000.0,
    "engine": "kyber",
-   "amount_out": 104082.466721,
-   "gap_pct": -79.184,
+   "amount_out": 100181.962201,
+   "gap_pct": -79.964,
    "route": [
     "Uniswap v4",
     "Aerodrome CL",
     "Curve Stable NG",
     "Aerodrome CL 2",
-    "Iziswap",
-    "Baseswap"
+    "Aerodrome",
+    "Maverick V2",
+    "Topazdex V3"
    ],
    "status": "thin"
   },
@@ -2433,120 +2475,120 @@
    "name": "Mercado Bitcoin",
    "asset": "USDT",
    "size_brl": 1000,
-   "usd_out": 175.8056,
-   "price": 5.6881,
+   "usd_out": 175.4879,
+   "price": 5.6984,
    "status": "ok"
   },
   {
    "name": "Mercado Bitcoin",
    "asset": "USDT",
    "size_brl": 50000,
-   "usd_out": 8763.5461,
-   "price": 5.7055,
+   "usd_out": 8763.6154,
+   "price": 5.7054,
    "status": "ok"
   },
   {
    "name": "Mercado Bitcoin",
    "asset": "USDT",
    "size_brl": 500000,
-   "usd_out": 87075.4015,
-   "price": 5.7421,
+   "usd_out": 87149.9017,
+   "price": 5.7372,
    "status": "ok"
   },
   {
    "name": "Mercado Bitcoin",
    "asset": "USDC",
    "size_brl": 1000,
-   "usd_out": 175.3686,
-   "price": 5.7023,
+   "usd_out": 175.2203,
+   "price": 5.7071,
    "status": "ok"
   },
   {
    "name": "Mercado Bitcoin",
    "asset": "USDC",
    "size_brl": 50000,
-   "usd_out": 8763.7549,
-   "price": 5.7053,
+   "usd_out": 8756.1548,
+   "price": 5.7103,
    "status": "ok"
   },
   {
    "name": "Mercado Bitcoin",
    "asset": "USDC",
    "size_brl": 500000,
-   "usd_out": 87568.0378,
-   "price": 5.7098,
+   "usd_out": 87436.0019,
+   "price": 5.7185,
    "status": "ok"
   },
   {
    "name": "Binance",
    "asset": "USDT",
    "size_brl": 1000,
-   "usd_out": 175.4448,
-   "price": 5.6998,
+   "usd_out": 175.2388,
+   "price": 5.7065,
    "status": "ok"
   },
   {
    "name": "Binance",
    "asset": "USDT",
    "size_brl": 50000,
-   "usd_out": 8772.2376,
-   "price": 5.6998,
+   "usd_out": 8761.9381,
+   "price": 5.7065,
    "status": "ok"
   },
   {
    "name": "Binance",
    "asset": "USDT",
    "size_brl": 500000,
-   "usd_out": 87644.6752,
-   "price": 5.7049,
+   "usd_out": 87619.3814,
+   "price": 5.7065,
    "status": "ok"
   },
   {
    "name": "OKX",
    "asset": "USDT",
    "size_brl": 1000,
-   "usd_out": 175.3063,
-   "price": 5.7043,
+   "usd_out": 175.1252,
+   "price": 5.7102,
    "status": "ok"
   },
   {
    "name": "OKX",
    "asset": "USDT",
    "size_brl": 50000,
-   "usd_out": 8764.9822,
-   "price": 5.7045,
+   "usd_out": 8756.2607,
+   "price": 5.7102,
    "status": "ok"
   },
   {
    "name": "OKX",
    "asset": "USDT",
    "size_brl": 500000,
-   "usd_out": 87645.633,
-   "price": 5.7048,
+   "usd_out": 87554.6373,
+   "price": 5.7107,
    "status": "ok"
   },
   {
    "name": "Foxbit",
    "asset": "USDT",
    "size_brl": 1000,
-   "usd_out": 175.4601,
-   "price": 5.6993,
+   "usd_out": 175.1037,
+   "price": 5.7109,
    "status": "ok"
   },
   {
    "name": "Foxbit",
    "asset": "USDT",
    "size_brl": 50000,
-   "usd_out": 8773.0072,
-   "price": 5.6993,
+   "usd_out": 8755.1874,
+   "price": 5.7109,
    "status": "ok"
   },
   {
    "name": "Foxbit",
    "asset": "USDT",
    "size_brl": 500000,
-   "usd_out": 87712.7992,
-   "price": 5.7004,
+   "usd_out": 87535.1617,
+   "price": 5.712,
    "status": "ok"
   }
  ]
